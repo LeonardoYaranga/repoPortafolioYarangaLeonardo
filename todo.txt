@@ -1,7 +1,10 @@
-Podrias agregar estos proyectos en la PORTAFOLIO section porfavor?
+# Tareas Pendientes del Portafolio
 
-https://github.com/LeonardoYaranga/PlatformGame2D
-
-https://github.com/LeonardoYaranga/Beyond_The_Screen
-
-(Poner las fotos)
+## Proyectos a Enriquecer y Analizar en GitHub:
+1. [x] Estructurar projects.js desacoplado con categorías, perspectiva dual, retos y galería.
+2. [x] Implementar sistema de filtros por categoría (Todos, Videojuegos, Software).
+3. [x] Implementar Modal Popup interactivo con sidebar + contenido detallado.
+4. [x] Analizar repositorio de 'Beyond the Screen' para extraer retos técnicos reales, diagramas FSM y detalles de gameplay.
+5. [ ] Analizar repositorio de 'Resources-Dashboard' para extraer capturas de telemetría y detalles del backend Linux (/proc).
+6. [ ] Analizar repositorio de 'ReactBananaCocktailsGrupo4' para extraer detalles del panel de administración y CRUD.
+7. [ ] Añadir futuros proyectos de videojuegos o game jams en projects.js cuando estén listos.

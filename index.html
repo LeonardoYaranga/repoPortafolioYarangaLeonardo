@@ -14,284 +14,275 @@
 </head>
 
 <body>
-  <!-- HEADER DESIGN -->
-  <header class="header">
-    <a href="#" class="logo">Portfolio</a>
-    <i class="fa-solid fa-bars" id="menu-icon"></i>
-    <nav class="navbar">
-      <a href="#home" class="active">Home</a>
-      <a href="#portafolio">Portfolio</a>
-      <a href="#services">Skills</a>
+  <!-- STICKY FLOATING CONTROLS -->
+  <button class="sticky-menu-btn" id="menu-trigger-btn" aria-label="Abrir menú de navegación">
+    <i class="fa-solid fa-bars-staggered"></i>
+  </button>
 
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+  <div class="sticky-lang-switch" id="lang-switch-btn" role="button" tabindex="0" aria-label="Cambiar idioma">
+    <div class="lang-switch-track" id="lang-switch-track">
+      <span class="lang-pill-indicator"></span>
+      <span class="lang-opt opt-es active">ES</span>
+      <span class="lang-opt opt-en">EN</span>
+    </div>
+  </div>
+
+  <!-- OFF-CANVAS HORIZONTAL SIDEBAR MENU -->
+  <div class="side-menu-drawer" id="side-menu-drawer" aria-hidden="true">
+    <div class="side-menu-backdrop" id="side-menu-backdrop"></div>
+    <aside class="side-menu-content">
+      <div class="side-menu-header">
+        <span class="side-menu-title" data-i18n="nav_title">NAVEGACIÓN</span>
+        <button class="side-menu-close-btn" id="side-menu-close-btn" aria-label="Cerrar menú">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <nav class="side-nav-links">
+        <a href="#home" class="side-nav-item active">
+          <span class="nav-num">01</span>
+          <span class="nav-label" data-i18n="nav_home">HOME</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="#portafolio" class="side-nav-item">
+          <span class="nav-num">02</span>
+          <span class="nav-label" data-i18n="nav_portfolio">PORTFOLIO</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="#services" class="side-nav-item">
+          <span class="nav-num">03</span>
+          <span class="nav-label" data-i18n="nav_skills">SKILLS</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="side-nav-item">
+          <span class="nav-num">04</span>
+          <span class="nav-label" data-i18n="nav_contact">CONTACT</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </nav>
+
+      <div class="side-menu-footer">
+        <p class="side-footer-name">Leonardo Yaranga</p>
+        <p class="side-footer-role" data-i18n="role_subtitle">Software Engineer & Game Developer</p>
+        <div class="side-footer-links">
+          <a href="https://github.com/LeonardoYaranga" target="_blank" title="GitHub"><i
+              class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/leonardo-yaranga-0a5447220/" target="_blank" title="LinkedIn"><i
+              class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://sandrocj210.itch.io/uncooked-dish-or-die" target="_blank" title="Itch.io"><i
+              class="fa-brands fa-itch-io"></i></a>
+        </div>
+      </div>
+    </aside>
+  </div>
   <main>
+    <!-- TOP STATIC BANNER (SCROLLS WITH PAGE) -->
+    <div class="top-banner-bar">
+      <div class="top-banner-content">
+        <span class="banner-title" data-i18n="banner_title">PROFESSIONAL PORTFOLIO 2026</span>
+        <span class="banner-divider">//</span>
+        <span class="banner-location" data-i18n="banner_location">
+          <span class="live-dot"></span> ECUADOR & REMOTE
+        </span>
+      </div>
+    </div>
+
     <!--HOME SECTION DESIGN -->
     <section class="home" id="home">
       <div class="home-content">
-        <h3>Hi, my name is</h3>
+        <h3 data-i18n="home_greeting">Hi, my name is</h3>
         <h1>Leonardo Yaranga</h1>
         <h3>
-          And I'm a
-          <span class="multiple-text">Software engineer</span>
+          <span data-i18n="home_im">And I'm a</span>
+          <span class="multiple-text-1"></span>
+          <span class="typed-separator">&</span>
+          <span class="multiple-text-2"></span>
         </h3>
-        <p>
-          I am a person who is committed to what he has to do and does not
-          give up until he achieves what he has proposed. I like to work and
-          meet other people. Although sometimes I have a little bad time I am gratified when I
-          overcome challenges and overcome myself.
+        <p data-i18n="home_desc">
+          Soy una persona comprometida con la excelencia técnica, apasionado por resolver desafíos complejos en
+          arquitectura de software y desarrollo de videojuegos interactivos.
         </p>
-        <p>
-          Welcome to my portfolio! If you want to contact me here is my phone:
+        <p data-i18n="home_contact_p">
+          ¡Bienvenido a mi portafolio! Contáctame al teléfono:
           <a style="color: chocolate" href="tel:+0995667373">0995667373</a>,
-          or write to me at
+          o escríbeme a
           <a style="color: chocolate" href="mailto:leonardo.yaranga@gmail.com">leonardo.yaranga@gmail.com</a>.
         </p>
         <social-media-links></social-media-links>
       </div>
       <div class="home-img">
-        <img src="./images/FotoGrande.jpeg" alt="" />
+        <img src="./images/FotoGrande.jpeg" alt="Leonardo Yaranga" />
       </div>
     </section>
-
-
 
 
     <!-- PORTAFOLIO SECTION DESIGN -->
     <section class="portafolio" id="portafolio">
-      <h2 class="heading">Latest <span>Projects</span></h2>
-      <div class="portafolio-container">
-        <div class="portafolio-box">
-          <div class="project-badge" title="Video Game Project">
-            <i class="fa-solid fa-gamepad"></i>
-          </div>
-          <a href="https://github.com/LeonardoYaranga/Beyond_The_Screen/tree/main" class="project-link" target="_blank"
-            title="View Repository">
-            <i class="fa-brands fa-github"></i>
-          </a>
-          <img src="./images/projects/MainScreenBeyondTheScreen.png" alt="Beyond the Screen" />
-          <div class="portafolio-layer">
-            <h4>Beyond the Screen</h4>
-            <p>
-              A 2D roguelike game featuring chapter-based saving, dialogue systems,
-              scene transitions, AI, and multiple endings. Character behaviors are
-              managed using Finite State Machines (FSMs).
-            </p>
-          </div>
-        </div>
-        <div class="portafolio-box">
-          <div class="project-badge" title="Resource monitoring project">
-            <i class="fa-solid fa-display"></i>
-          </div>
-          <a href="https://github.com/LeonardoYaranga/Resources-Dashboard" class="project-link" target="_blank"
-            title="View Repository">
-            <i class="fa-brands fa-github"></i>
-          </a>
-          <img src="./images/projects/Resources-Dashboard-main.jpg" alt="moneyTracker" />
-          <div class="portafolio-layer">
-            <h4>Resources-Dashboard</h4>
-            <p>
-              Real-time monitoring system of resources such as CPU, RAM, Disk,
-              Network and Processes in Linux environments, with JWT protected
-              authentication. It generates notifications when resource usage
-              exceeds a predefined threshold and allows consulting usage
-              reports while the user's session is active.
-            </p>
-          </div>
-        </div>
-        <div class="portafolio-box">
-          <div class="project-badge" title="Personal finance management project">
-            <i class="fa-solid fa-sack-dollar"></i>
-          </div>
-          <a href="https://github.com/JoelRiveraL/MoneyTracker" class="project-link" target="_blank"
-            title="View Repository">
-            <i class="fa-brands fa-github"></i>
-          </a>
-          <img src="./images/projects/moneyTracker.png" alt="moneyTracker" />
-          <div class="portafolio-layer">
-            <h4>Money Tracker</h4>
-            <p>
-              Application to manage personal finances, allowing you to record
-              income, expenses and debts payable or receivable. Debts include
-              due dates with automatic notifications. It also offers notes
-              management, transaction search and generation of downloadable
-              PDF reports.
-            </p>
-          </div>
-        </div>
+      <h2 class="heading" data-i18n="portfolio_heading">Latest <span>Projects</span></h2>
 
+      <!-- FILTER TABS -->
+      <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all" data-i18n="filter_all">
+          <i class="fa-solid fa-layer-group"></i> Todos
+        </button>
+        <button class="filter-btn" data-filter="game" data-i18n="filter_game">
+          <i class="fa-solid fa-gamepad"></i> Videojuegos & Game Dev
+        </button>
+        <button class="filter-btn" data-filter="software" data-i18n="filter_software">
+          <i class="fa-solid fa-laptop-code"></i> Software & Sistemas
+        </button>
+      </div>
 
-        <div class="portafolio-box">
-          <div class="project-badge" title="Online store">
-            <i class="fa-solid fa-store"></i>
-          </div>
-          <a href="https://github.com/LeonardoYaranga/BananaCocktailsTiendaOnlineGrupo4" class="project-link"
-            target="_blank" title="View Repository">
-            <i class="fa-brands fa-github"></i>
-          </a>
-          <img src="./images/projects/BananaCokctailsMain.jpg" alt="BananaCokctailsMain" />
-          <div class="portafolio-layer">
-            <h4>Local online store</h4>
-            <p>
-              An online store that displays your products and can add them to
-              the cart to generate an invoice.
-            </p>
-          </div>
-        </div>
-        <div class="portafolio-box">
-          <div class="project-badge" title="Online store with administration">
-            <i class="fa-solid fa-user-gear"></i>
-          </div>
-          <a href="https://github.com/LeonardoYaranga/ReactBananaCocktailsGrupo4" class="project-link" target="_blank"
-            title="View Repository">
-            <i class="fa-brands fa-github"></i>
-          </a>
-          <img src="./images/projects/TiendaOnlineConAdministracion.jpg" alt="TiendaOnlineConAdministracion" />
-          <div class="portafolio-layer">
-            <h4>Online store with administration</h4>
-            <p>
-              Besides being able to display the products and add them to the
-              cart you can manage the available products where only the
-              authorized user can add, view, edit and disable products that
-              will be reflected for customers users.
-            </p>
-          </div>
-        </div>
-        <div class="portafolio-box">
-          <div class="project-badge" title="Student management">
-            <i class="fa-solid fa-user-graduate"></i>
-          </div>
-          <a href="https://github.com/ericklasluisa/GestionEstudiantes" class="project-link" target="_blank"
-            title="View Repository">
-            <i class="fa-brands fa-github"></i>
-          </a>
-          <img src="./images/projects/GestionEstudiantes.jpg" alt="GestionEstudiantes" />
-          <div class="portafolio-layer">
-            <h4>Student management</h4>
-            <p>
-              Managing the students in a class or multiple classes can make it
-              easier for a teacher to keep local records.
-            </p>
-          </div>
-        </div>
-        <div class="portafolio-box">
-          <div class="project-badge" title="Passenger and route scheduling">
-            <i class="fa-solid fa-taxi"></i>
-          </div>
-          <a href="https://github.com/JoshSy01/T10-ProgressTeam" class="project-link" target="_blank"
-            title="View Repository">
-            <i class="fa-brands fa-github"></i>
-          </a>
-          <img src="./images/projects/AirportTaxiScheduling.jpg" alt="AirportTaxiScheduling" />
-          <div class="portafolio-layer">
-            <h4>Passenger and route scheduling</h4>
-            <p>
-              It was developed to make it easier to manage a cab service with
-              recurring passengers that would be saved as contacts, it also
-              helps to not forget the races and generate reports of all trips
-              made.
-            </p>
-          </div>
-        </div>
-
+      <!-- DYNAMIC PROJECTS GRID -->
+      <div class="portafolio-container" id="projects-grid">
+        <!-- Rendered dynamically from projects.js -->
       </div>
     </section>
 
-    <!--SERVICES SECTION DESIGN -->
+    <!-- SERVICES / SKILLS & EDUCATION SECTION DESIGN -->
     <section class="services" id="services">
-      <h2 class="heading">My <span>skills</span></h2>
+      <h2 class="heading" data-i18n="skills_heading">Technical <span>Skills</span></h2>
+
       <div class="services-container">
-        <!-- Back Development -->
+        <!-- 1. Game Development -->
         <div class="services-box">
-          <i class="fa-solid fa-server"></i>
-          <h3>Backend</h3>
-          <p>I know how to work with this backend frameworks a and I can learn even more.</p>
-          <p>
-            <i class="devicon-nestjs-plain" title="Nest.js"></i>
-            <i class="devicon-flask-plain" title="Flask"></i>
-            <i class="devicon-fastapi-plain" title="FastAPI"></i>
+          <i class="fa-solid fa-gamepad category-icon"></i>
+          <h3>Game Development</h3>
+          <p data-i18n="skill_game_desc">Arquitectura de gameplay, sistemas de estados (FSM), diseño de herramientas
+            modulares e integración de recursos 2D/3D.
           </p>
+          <div class="skills-badges">
+            <span class="skill-pill"><i class="devicon-godot-plain"></i> Godot 4</span>
+            <span class="skill-pill"><i class="devicon-unity-plain"></i> Unity</span>
+            <span class="skill-pill"><i class="devicon-csharp-plain"></i> C#</span>
+            <span class="skill-pill"><i class="fa-solid fa-scroll"></i> GDScript</span>
+            <span class="skill-pill"><i class="devicon-blender-original"></i> Blender</span>
+            <span class="skill-pill"><i class="fa-solid fa-paintbrush"></i> Aseprite / Krita</span>
+          </div>
         </div>
 
-        <!-- UI/UX Designing -->
+        <!-- 2. Software & Systems Engineering -->
         <div class="services-box">
-          <i class="fa-solid fa-palette"></i>
-          <h3>UI/UX Designing</h3>
-          <p>I have been involved in applications involving the frontend.</p>
-          <p>
-            <i class="fa-brands fa-react" title="React"></i>
-            <i class="devicon-nextjs-plain" title="Next.js"></i>
-            <i class="devicon-angularjs-plain" title="Angular"></i>
-            <i class="devicon-tailwindcss-plain" title="TailwindCSS"></i>
-            <i class="devicon-materialui-plain" title="Material UI"></i>
-          </p>
+          <i class="fa-solid fa-laptop-code category-icon"></i>
+          <h3>Software & Systems</h3>
+          <p data-i18n="skill_software_desc">Desarrollo backend robusto, frontend reactivo, diseño de APIs REST y arquitectura modular de software.</p>
+          <div class="skills-badges">
+            <span class="skill-pill"><i class="devicon-python-plain"></i> Python</span>
+            <span class="skill-pill"><i class="devicon-typescript-plain"></i> TypeScript / JS</span>
+            <span class="skill-pill"><i class="devicon-nestjs-original"></i> Nest.js</span>
+            <span class="skill-pill"><i class="devicon-fastapi-plain"></i> FastAPI / Flask</span>
+            <span class="skill-pill"><i class="fa-brands fa-react"></i> React / Next.js</span>
+          </div>
         </div>
 
-        <!-- Database Management -->
+        <!-- 3. Databases & Persistence -->
         <div class="services-box">
-          <i class="fa-solid fa-database"></i>
-          <h3>Database Management</h3>
-          <p>
-            I know how to connect programs or applications with databases.
-          </p>
-          <p>
-            <i class="devicon-mongodb-plain" title="MongoDB"></i>
-            <i class="devicon-mysql-plain" title="MySQL"></i>
-            <i class="devicon-postgresql-plain" title="PostgreSQL"></i>
-            <i class="devicon-firebase-plain" title="Firebase"></i>
-          </p>
+          <i class="fa-solid fa-database category-icon"></i>
+          <h3>Databases & Storage</h3>
+          <p data-i18n="skill_db_desc">Modelado de bases de datos relacionales y NoSQL, consultas estructuradas y persistencia asíncrona de datos.</p>
+          <div class="skills-badges">
+            <span class="skill-pill"><i class="devicon-mongodb-plain"></i> MongoDB</span>
+            <span class="skill-pill"><i class="devicon-postgresql-plain"></i> PostgreSQL</span>
+            <span class="skill-pill"><i class="devicon-mysql-plain"></i> MySQL</span>
+            <span class="skill-pill"><i class="devicon-firebase-plain"></i> Firebase</span>
+          </div>
         </div>
 
-        <!-- Programming -->
+        <!-- 4. Workflow, QA & Project Management -->
         <div class="services-box">
-          <i class="fa-solid fa-laptop-code"></i>
-          <h3>Programming</h3>
-          <p>I have knowledge of programming languages and tools.</p>
-          <p>
-            <i class="fa-brands fa-python" title="Python"></i>
-            <i class="fa-brands fa-java" title="Java"></i>
-            <i class="fa-brands fa-microsoft" title="C#"></i>
-            <i class="devicon-typescript-plain" title="TypeScript"></i>
-            <i class="devicon-dart-plain" title="Dart"></i>
-          </p>
+          <i class="fa-solid fa-list-check category-icon"></i>
+          <h3>Management & DevOps</h3>
+          <p data-i18n="skill_mgmt_desc">Flujo colaborativo Git, integración ágil (Scrum/Kanban) y modelado BPMN.</p>
+          <div class="skills-badges">
+            <span class="skill-pill"><i class="fa-brands fa-github"></i> Git / GitHub</span>
+            <span class="skill-pill"><i class="devicon-docker-plain"></i> Docker</span>
+            <span class="skill-pill"><i class="devicon-jira-plain"></i> Jira / Trello</span>
+            <span class="skill-pill"><i class="fa-solid fa-users-gear"></i> Scrum / Kanban</span>
+            <span class="skill-pill"><i class="fa-solid fa-diagram-project"></i> Bizagi (BPMN)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- EDUCATION & LANGUAGES WRAPPER -->
+      <div class="education-languages-wrapper">
+        <!-- Education Card -->
+        <div class="edu-lang-box">
+          <div class="edu-lang-header">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <h3 data-i18n="edu_heading">Education</h3>
+          </div>
+          <div class="edu-lang-content">
+            <h4>Universidad de las Fuerzas Armadas ESPE</h4>
+            <p class="degree-title" data-i18n="edu_degree">Ingeniería de Software / Software Engineering</p>
+          </div>
         </div>
 
-        <!-- Additional Tools -->
-        <div class="services-box">
-          <i class="fa-solid fa-tools"></i>
-          <h3> Other Tools</h3>
-          <p>
-            I work with additional development tools.
-          </p>
-          <p>
-
-            <i class="fa-brands fa-github" title="GitHub"></i>
-            <i class="fa-brands fa-docker" title="Docker"></i>
-            <i class="devicon-jira-plain" title="Jira"></i>
-            <i class="devicon-firebase-plain" title="Firebase Auth"></i>
-            <i class="devicon-selenium-plain" title="Selenium"></i>
-          </p>
+        <!-- Languages Card -->
+        <div class="edu-lang-box">
+          <div class="edu-lang-header">
+            <i class="fa-solid fa-language"></i>
+            <h3 data-i18n="lang_heading">Languages</h3>
+          </div>
+          <div class="edu-lang-content">
+            <div class="language-item">
+              <span class="lang-name"><i class="fa-solid fa-comment-dots"></i> <span
+                  data-i18n="lang_es_label">Español:</span></span>
+              <span class="lang-level" data-i18n="lang_es_level">Nativo</span>
+            </div>
+            <div class="language-item">
+              <span class="lang-name"><i class="fa-solid fa-earth-americas"></i> <span
+                  data-i18n="lang_en_label">Inglés:</span></span>
+              <span class="lang-level" data-i18n="lang_en_level">Intermedio / B2 (Instituto de Idiomas ESPE)</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!--CONTACT SECTION DESIGN -->
+    <!-- CONTACT / LET'S CONNECT SECTION DESIGN -->
     <section class="contact" id="contact">
-      <h2 class="heading">Contact <span>Me</span></h2>
-      <form id="contact-form" onsubmit="sendEmail(event)">
-        <div class="input-box">
-          <input type="text" id="contact-name" placeholder="Full Name" required />
-          <input type="email" id="contact-email" placeholder="Email Address" required />
+      <div class="contact-container">
+        <div class="contact-text-col">
+          <h2 class="contact-heading" data-i18n="contact_heading">LET'S <span>CONNECT</span></h2>
+          <p class="contact-subtitle" data-i18n="contact_subtitle">Available for on-site opportunities in Ecuador or remote roles worldwide.</p>
         </div>
-        <div class="input-box">
-          <input type="tel" id="contact-phone" placeholder="Mobile Number" />
-          <input type="text" id="contact-subject" placeholder="Email Subject" required />
+
+        <div class="connect-links-grid">
+          <a href="mailto:leonardo.yaranga@gmail.com" class="connect-btn">
+            <span class="connect-btn-text"><i class="fa-solid fa-envelope"></i> EMAIL</span>
+            <i class="fa-solid fa-arrow-trend-up connect-arrow"></i>
+          </a>
+
+          <a href="https://github.com/LeonardoYaranga" target="_blank" rel="noopener noreferrer" class="connect-btn">
+            <span class="connect-btn-text"><i class="fa-brands fa-github"></i> GITHUB</span>
+            <i class="fa-solid fa-arrow-trend-up connect-arrow"></i>
+          </a>
+
+          <a href="https://wyes-lje.itch.io/" target="_blank" rel="noopener noreferrer" class="connect-btn">
+            <span class="connect-btn-text"><i class="fa-brands fa-itch-io"></i> ITCH.IO</span>
+            <i class="fa-solid fa-arrow-trend-up connect-arrow"></i>
+          </a>
+
+          <a href="https://www.linkedin.com/in/leonardo-yaranga-0a5447220/" target="_blank" rel="noopener noreferrer" class="connect-btn">
+            <span class="connect-btn-text"><i class="fa-brands fa-linkedin-in"></i> LINKEDIN</span>
+            <i class="fa-solid fa-arrow-trend-up connect-arrow"></i>
+          </a>
         </div>
-        <textarea id="contact-body" cols="30" rows="10" placeholder="Your Message" required></textarea>
-        <input type="submit" value="Send Message" class="btn" />
-      </form>
+      </div>
     </section>
+
+    <!-- PROJECT DETAILS MODAL POPUP -->
+    <div id="project-modal" class="project-modal hidden" aria-hidden="true" role="dialog">
+      <div class="modal-backdrop" id="modal-backdrop"></div>
+      <div class="modal-dialog">
+        <button class="modal-close-btn" id="modal-close-btn" aria-label="Cerrar modal">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="modal-content" id="modal-content">
+          <!-- Dynamic Content Injected via script.js -->
+        </div>
+      </div>
+    </div>
   </main>
 
   <!-- FOOTER DESIGN -->
@@ -313,6 +304,7 @@
   <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
   <!--To give the effect of typing and retyping some words-->
 
+  <script src="projects.js"></script>
   <script src="script.js"></script>
 </body>
 
