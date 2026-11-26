@@ -5,6 +5,411 @@
 
 const projectsData = [
   {
+    id: "a-chambear",
+    title: "¡A Chambear!",
+    category: "game",
+    badgeIcon: "fa-solid fa-gamepad",
+    badgeLabel: {
+      es: "Videojuego / Simulador Económico & Visual Novel",
+      en: "Video Game / Economic Sim & Visual Novel",
+    },
+    tagline: {
+      es: "Simulador de gestión financiera y novela visual isekai con minijuegos en Godot 4, con UI diseñada en Krita, bocetado colaborativo en Figma, documentación visual en Obsidian Canvas y gestión ágil con Kanban.",
+      en: "Financial management simulator and isekai visual novel with minigames in Godot 4, featuring custom UI art in Krita, collaborative Figma ideation, visual Obsidian Canvas documentation, and Kanban agile workflow.",
+    },
+    thumbnail: "./images/projects/AChambear/itch_cover.png",
+    role: {
+      es: "Director de Game Design, Arquitecto de Sistemas Económicos, Programador & UI Artist",
+      en: "Lead Game Designer, Economic Systems Architect, Programmer & UI Artist",
+    },
+    technologies: [
+      "Godot Engine 4",
+      "GDScript",
+      "Dialogic 2",
+      "i18n (ES/EN)",
+      "Krita (UI & 2D Art)",
+      "Obsidian (.canvas GDD)",
+      "Figma",
+      "Kanban",
+      "Git",
+    ],
+    links: {
+      github: "https://github.com/AxelHerrera4/GameJamFinanciero",
+      githubPrivate: true, // Cambiar a false cuando el repositorio pase a ser público
+      itchio: "https://wyes-lje.itch.io/a-chambear",
+    },
+    details: {
+      summary: {
+        es: "Proyecto desarrollado en equipo de 7 integrantes (LLAJP Games) para la Zoud GameLab Financial Literacy (FinLit) Jam 2026 (Noviembre 2026, tema: 'Make FinLit Fun'). Es un simulador de gestión financiera y novela visual isekai de 21 días donde debes sobrevivir trabajando en distintos oficios para pagar cuotas semanales con intereses moratorios y evitar tentaciones. Dirigí el diseño económico y de sistemas, programé el núcleo del juego (`GameManager`, `GameState`, `LocalizationManager` ES/EN, Cartilla Nocturna, Mapa de Despacho, Skills y múltiples minijuegos), diseñé e ilustré las interfaces principales (Daily Ledger, Mapa y HUD) junto con assets de minijuegos en Krita, prototipé ideas iniciales en Figma, estructuré la documentación técnica de forma visual en Obsidian (`.canvas`) y coordiné el flujo ágil del equipo en Kanban.",
+        en: "Built with a 7-person multidisciplinary team (LLAJP Games) for Zoud GameLab Financial Literacy (FinLit) Jam 2026 (November 2026, theme: 'Make FinLit Fun'). It is a 21-day isekai financial management simulator and visual novel where players juggle jobs to pay weekly debt installments with compound penalties while avoiding financial temptations. I directed economic and systems design, programmed core architecture (`GameManager`, `GameState`, `LocalizationManager` ES/EN, Daily Ledger, Dispatch Map, Skills, and several minigames), designed and drew the main UI (Daily Ledger, Map, HUD) and minigame assets in Krita, ideated early minigame drafts in Figma, migrated specs into visual Obsidian `.canvas` boards, and coordinated agile delivery via Kanban.",
+      },
+      mainMedia: {
+        type: "image",
+        src: "./images/projects/AChambear/map_and_ledger_merged.png",
+        caption: {
+          es: "Mapa interactivo de oficios con HUD superior y Cartilla Contable Nocturna (Daily Ledger), con UI diseñada en Krita.",
+          en: "Interactive job dispatch map with top HUD and Daily Accounting Ledger, featuring custom UI designed in Krita.",
+        },
+      },
+      engineeringPerspective: {
+        title: {
+          es: "Perspectiva de Ingeniería & Sistemas Económicos",
+          en: "Engineering & Economic Systems Perspective",
+        },
+        icon: "fa-solid fa-code",
+        points: [
+          {
+            title: {
+              es: "Motor Económico, `GameState` y Persistencia JSON:",
+              en: "Economic Engine, `GameState` & JSON Persistence:",
+            },
+            desc: {
+              es: "Implementación del ciclo de 21 días (3 semanas) con cálculo de saldo proyectado en tiempo real en la Cartilla Nocturna, cobros dominicales con interés compuesto moratorio (+15% y +30%), saturación dinámica por oferta/demanda de oficios y 4 finales financieros según salud, ánimo y solvencia.",
+              en: "Built the 21-day (3-week) loop featuring real-time projected balance calculation in the Daily Ledger, Sunday debt collection with compound penalty interest (+15% / +30%), dynamic job market saturation, and 4 endings driven by health, mood, and solvency.",
+            },
+          },
+          {
+            title: {
+              es: "Localización Bilingüe Integral (`LocalizationManager` ES/EN) & Dialogic 2:",
+              en: "Full Bilingual Localization (`LocalizationManager` ES/EN) & Dialogic 2:",
+            },
+            desc: {
+              es: "Arquitectura de internacionalización en tiempo real para menús, HUD, minijuegos y líneas de tiempo de novela visual en Dialogic 2 mediante `DialogicBridge` y guardado automático.",
+              en: "Real-time internationalization system spanning menus, HUD, minigames, and Dialogic 2 visual novel timelines via `DialogicBridge` alongside automatic JSON save/load.",
+            },
+          },
+          {
+            title: {
+              es: "Minijuegos Modulares, Sistema de Skills & Builds de Producción:",
+              en: "Modular Minigames, Skills Progression & Production Builds:",
+            },
+            desc: {
+              es: "Programación de minijuegos (Reencarnación, Herrería, Casino y Mercado Negro con eventos de éxito/fracaso diferidos en días), progresión de niveles por oficio que reduce el coste energético, shaders 2D (`legendary_sword_glow.gdshader`) y configuración segura de builds ocultando hacks de debug.",
+              en: "Programmed playable minigames (Reincarnation, Blacksmith, Casino, and Black Market with delayed multi-day outcome popups), skill progression reducing energy costs, 2D shaders (`legendary_sword_glow.gdshader`), and clean production builds stripping debug cheats.",
+            },
+          },
+        ],
+      },
+      gamePerspective: {
+        title: {
+          es: "Perspectiva de Game Design, Arte UI en Krita & Gestión Ágil",
+          en: "Game Design, Krita UI Art & Agile Production Perspective",
+        },
+        icon: "fa-solid fa-compass-drafting",
+        points: [
+          {
+            title: {
+              es: "De Bocetos Rápidos en Figma a Documentación Visual en Obsidian (`.canvas`):",
+              en: "From Rapid Figma Ideation to Visual Obsidian (`.canvas`) Documentation:",
+            },
+            desc: {
+              es: "Uso colaborativo de Figma para aterrizar ideas tempranas y fases de los minijuegos, trasladando luego las especificaciones detalladas a más de 18 tableros visuales `.canvas` en Obsidian (`DailyLedger.canvas`, `Debt.canvas`, `DispatchMap.canvas`, `Skills.canvas`, etc.) para lograr mayor claridad que los `.md` planos.",
+              en: "Used Figma collaboratively to sketch early minigame concepts and phases, then consolidated detailed system specs and wireframes into 18+ visual Obsidian `.canvas` boards (`DailyLedger.canvas`, `Debt.canvas`, `DispatchMap.canvas`, `Skills.canvas`, etc.) for instant team clarity over plain Markdown.",
+            },
+          },
+          {
+            title: {
+              es: "Diseño e Ilustración de Interfaces y Assets en Krita:",
+              en: "UI Design & Minigame Asset Illustration in Krita:",
+            },
+            desc: {
+              es: "Creación directa en Krita de las pantallas del **Daily Ledger**, **Mapa de Despacho**, **HUD** y diversos assets para los minijuegos, acoplándonos entre programadores para cubrir el arte funcional mientras los ilustradores se enfocaban en personajes y escenarios.",
+              en: "Designed and illustrated the **Daily Ledger**, **Dispatch Map**, **HUD**, and minigame sprites directly in Krita—teaming up with fellow programmers on functional assets so lead artists could focus on character portraits and backgrounds.",
+            },
+          },
+          {
+            title: {
+              es: "Metodología Ágil Kanban & Educación Financiera Lúdica:",
+              en: "Kanban Agile Workflow & Playful Financial Literacy:",
+            },
+            desc: {
+              es: "Coordinación de entregables entre 7 integrantes mediante tablero Kanban y traducción de conceptos financieros (presupuesto, sesgo del presente, interés compuesto) en decisiones con humor isekai.",
+              en: "Coordinated deliverables across 7 team members using a Kanban board while translating real financial concepts (budgeting, present bias, compound interest) into humorous isekai choices.",
+            },
+          },
+        ],
+      },
+      challengesAndLearnings: [
+        {
+          challenge: {
+            es: "Mantener alineado a un equipo de 7 personas (programación, diseño, arte y audio) con sistemas económicos interconectados en los tiempos ajustados de una Game Jam.",
+            en: "Keeping a 7-person multidisciplinary team (engineering, design, art, audio) aligned around interconnected economic systems under tight Game Jam deadlines.",
+          },
+          learning: {
+            es: "Combinar bocetos rápidos en Figma con documentación modular visual en Obsidian `.canvas` y seguimiento en Kanban redujo drásticamente las dudas entre áreas y aceleró la integración.",
+            en: "Pairing rapid Figma sketches with modular visual Obsidian `.canvas` boards and a Kanban tracker eliminated cross-discipline ambiguity and sped up feature integration.",
+          },
+        },
+        {
+          challenge: {
+            es: "Cubrir la gran demanda de interfaces y sprites para 6 minijuegos sin saturar a los artistas principales de personajes y fondos.",
+            en: "Meeting the heavy UI and sprite demand across 6 minigames without bottlenecking lead character and environment artists.",
+          },
+          learning: {
+            es: "Asumir desde programación la creación en Krita del Daily Ledger, Mapa, HUD y assets de minijuegos, logrando una estética coherente y entregas paralelas sin bloqueos.",
+            en: "Stepping in with Krita to craft the Daily Ledger, Map, HUD, and minigame assets alongside fellow programmers, keeping production parallel and visually cohesive.",
+          },
+        },
+      ],
+      gallery: [
+        {
+          src: "./images/projects/AChambear/boards/figma_board.png",
+          caption: {
+            es: "1. Ideación General en Figma: Tablero colaborativo inicial con propuestas conceptuales, flujo general y bocetos rápidos de minijuegos.",
+            en: "1. General Figma Ideation: Collaborative board with early game concepts, core flow, and rapid minigame sketches.",
+          },
+        },
+        {
+          src: "./images/projects/AChambear/boards/MiniGDDAChambear.png",
+          caption: {
+            es: "2. MiniGDD Master HUB en Obsidian (.canvas): Arquitectura documental visual que articula pilares, core loop de 21 días, alcance y sistemas.",
+            en: "2. MiniGDD Master HUB in Obsidian (.canvas): Visual documentation architecture linking design pillars, 21-day core loop, scope, and systems.",
+          },
+        },
+        {
+          src: "./images/projects/AChambear/boards/AchambearHUDWireframe.png",
+          caption: {
+            es: "3. Wireframe en Obsidian (.canvas) — HUD Superior: Especificación de expresiones chibi reactivas al ánimo, barras de recursos y reloj de fases.",
+            en: "3. Obsidian (.canvas) Wireframe — Top HUD: Specification of mood-reactive chibi expressions, resource bars, and daily phase clock.",
+          },
+        },
+        {
+          src: "./images/projects/AChambear/boards/obsidian_canvas_daily_ledger.png",
+          caption: {
+            es: "4. Wireframe en Obsidian (.canvas) — Cartilla Nocturna: Diseño en capas y texturas base en Krita para el balance de ingresos, gastos y deuda.",
+            en: "4. Obsidian (.canvas) Wireframe — Daily Ledger: Layered UI specification and Krita base textures for nightly income, expense, and debt balancing.",
+          },
+        },
+        {
+          src: "./images/projects/AChambear/boards/obsidian_canvas_dispatch_map.png",
+          caption: {
+            es: "5. Wireframe en Obsidian (.canvas) — Mapa de Despacho: Estructura de tarjetas Polaroid por oficio, pop-up de oferta/saturación y navegación.",
+            en: "5. Obsidian (.canvas) Wireframe — Dispatch Map: Polaroid job cards layout, wage/saturation popup specification, and turn navigation.",
+          },
+        },
+        {
+          src: "./images/projects/AChambear/boards/kanban_board.png",
+          caption: {
+            es: "6. Gestión Ágil con Kanban: Tablero del equipo (LLAJP Games) organizando roadmap de milestones, tareas en progreso y más de 40 entregables completados.",
+            en: "6. Agile Kanban Management: Team board (LLAJP Games) tracking milestone roadmaps, active work-in-progress, and 40+ completed deliverables.",
+          },
+        },
+        {
+          src: "./images/projects/AChambear/all_minigames_merged.png",
+          caption: {
+            es: "7. Resultado en el Juego — Minijuegos de Oficios y Tentaciones: Construcción, Tala, Pesca, Casino y Herrería en ejecución.",
+            en: "7. In-Game Result — Job & Temptation Minigames: Construction, Logging, Fishing, Casino, and Blacksmithing in action.",
+          },
+        },
+        {
+          src: "./images/projects/AChambear/characters_toguether_v2.png",
+          caption: {
+            es: "8. Resultado en el Juego — Elenco de Personajes: Diseño conceptual y retratos integrados en los diálogos bilingües con Dialogic 2.",
+            en: "8. In-Game Result — Character Roster: Concept art and character portraits integrated into bilingual Dialogic 2 visual novel timelines.",
+          },
+        },
+      ],
+    },
+  },
+  {
+    id: "i-am",
+    title: "I am...?",
+    category: "game",
+    badgeIcon: "fa-solid fa-gamepad",
+    badgeLabel: {
+      es: "Videojuego / Sigilo 2D & Suspenso Psicológico",
+      en: "Video Game / 2D Stealth & Psychological Thriller",
+    },
+    tagline: {
+      es: "Juego de sigilo cenital 2D y puzles psicológicos en Godot 4 sobre un paciente amnésico en bucle temporal, estructurado con documentación visual en Obsidian Canvas y metodología ágil Kanban.",
+      en: "2D top-down stealth and psychological puzzle game in Godot 4 about an amnesiac patient in a time loop, structured with visual Obsidian Canvas documentation and Kanban agile workflow.",
+    },
+    thumbnail: "./images/projects/IAm/itch_cover.png",
+    role: {
+      es: "Diseñador de Sistemas, Programador Principal de Gameplay & Arquitecto de Documentación",
+      en: "Systems Designer, Lead Gameplay Programmer & Documentation Architect",
+    },
+    technologies: [
+      "Godot Engine 4",
+      "GDScript",
+      "Dialogic 2",
+      "Navigation2D & Stealth AI",
+      "Obsidian (.canvas GDD)",
+      "Kanban",
+      "Git",
+    ],
+    links: {
+      github:
+        "https://github.com/AxelHerrera4/GAMEJAM_SANDA_2026_GRUPO_LAMDA_GAMES",
+      itchio: "https://delios1104.itch.io/i-am",
+    },
+    details: {
+      summary: {
+        es: "Proyecto desarrollado junto a Grupo Lamda Games para la Game Jam SANDA 2026 (Agosto 2026, tema: 'Fragmentos'). Eres el Paciente 6174, un amnésico atrapado en un asilo que debe infiltrarse burlando guardias letales, hackear terminales en tiempo real y recuperar fragmentos de memoria (`hack`, `attack`, `camouflage`) a lo largo de 3 bucles de conciencia. Construí la arquitectura base (`GameManager`, `SignalHub`, `FragmentManager`), la IA de patrullaje y combate de guardias (`PatrolGuard` y `PistolGuard`), el controlador del jugador con estamina y `AnimationTree`, la integración narrativa dinámica por bucle en Dialogic 2 y transformé el GDD a un formato visual modular en Obsidian (`.canvas`) gestionado mediante tablero Kanban.",
+        en: "Developed with Grupo Lamda Games for Game Jam SANDA 2026 (August 2026, theme: 'Fragments'). You play as Patient 6174, an amnesiac trapped in an asylum who must sneak past lethal guards, hack real-time consoles, and recover memory fragments (`hack`, `attack`, `camouflage`) across 3 awareness loops. I built the core architecture (`GameManager`, `SignalHub`, `FragmentManager`), guard patrol & combat AI (`PatrolGuard` and `PistolGuard`), player controller with stamina and `AnimationTree`, loop-aware narrative integration in Dialogic 2, and transformed the GDD into visual Obsidian `.canvas` boards tracked under a Kanban workflow.",
+      },
+      mainMedia: {
+        type: "image",
+        src: "./images/projects/IAm/MainMenu2.png",
+        caption: {
+          es: "Pantalla principal y atmósfera psicológica de I am...?",
+          en: "Main title screen and psychological atmosphere of I am...?",
+        },
+      },
+      engineeringPerspective: {
+        title: {
+          es: "Perspectiva de Ingeniería & Sistemas",
+          en: "Engineering & Systems Perspective",
+        },
+        icon: "fa-solid fa-code",
+        points: [
+          {
+            title: {
+              es: "Arquitectura de Eventos (`SignalHub`) y Progresión por Bucles (`FragmentManager`):",
+              en: "Event Bus (`SignalHub`) & Loop Progression (`FragmentManager`):",
+            },
+            desc: {
+              es: "Desacoplamiento entre escenas de juego, HUD y cinemáticas de ruptura (*Shatter*), controlando la apertura progresiva de zonas y carga de diálogos condicionales en Dialogic 2 según la iteración del bucle (`1th_time`, `2th_time`, `3th_time`).",
+              en: "Decoupled gameplay scenes, HUD alerts, and *Shatter* memory cutscenes via a central event bus, gating level progression and loading loop-specific Dialogic 2 timelines (`1th_time` through `3th_time`).",
+            },
+          },
+          {
+            title: {
+              es: "Jerarquía de IA Enemiga (`PatrolGuard` / `PistolGuard`) & Navigation2D:",
+              en: "Enemy AI Hierarchy (`PatrolGuard` / `PistolGuard`) & Navigation2D:",
+            },
+            desc: {
+              es: "Sistema de patrullaje sobre `NavigationRegion2D`, detección por conos de visión con transición a persecución y herencia orientada a objetos para diferenciar guardias cuerpo a cuerpo de guardias armados con instancia de proyectiles (`Bullet`) y knockback.",
+              en: "Autonomous patrol over `NavigationRegion2D`, vision-cone detection with pursuit states, and OOP inheritance separating melee guards from ranged `PistolGuard` units firing `Bullet` projectiles with knockback.",
+            },
+          },
+          {
+            title: {
+              es: "Controlador del Jugador, `AnimationTree` y Renderizado `Y-Sort`:",
+              en: "Player Controller, `AnimationTree` & `Y-Sort` Rendering:",
+            },
+            desc: {
+              es: "Gestión de salud, barra de estamina reactiva, animaciones direccionales mediante `AnimationNodeBlendSpace2D`, ordenamiento de profundidad dinámico con `y_sort_enabled`, ocultamiento inteligente de salas (`show_room.gd`) y empaquetado para Web, Linux y Windows.",
+              en: "Implemented health and reactive stamina management, 4-way `AnimationNodeBlendSpace2D` transitions, `y_sort_enabled` depth sorting, dynamic room culling (`show_room.gd`), and cross-platform Web, Linux, and Windows exports.",
+            },
+          },
+        ],
+      },
+      gamePerspective: {
+        title: {
+          es: "Perspectiva de Game Design, Documentación Visual & Gestión Ágil",
+          en: "Game Design, Visual Documentation & Agile Management Perspective",
+        },
+        icon: "fa-solid fa-sitemap",
+        points: [
+          {
+            title: {
+              es: "Arquitectura Documental Visual en Obsidian (`.canvas`):",
+              en: "Visual Documentation Architecture in Obsidian (`.canvas`):",
+            },
+            desc: {
+              es: "Conversión del MiniGDD tradicional en una red modular de lienzos visuales (`MiniGDD.canvas`, `Scope.canvas`, `StealthAndVision.canvas`, `FragmentsSystem.canvas`, wireframes y arcos narrativos), permitiendo consultar flujos de sigilo y mecánicas de un vistazo.",
+              en: "Transformed a traditional text GDD into an interconnected network of Obsidian `.canvas` boards (`MiniGDD.canvas`, `Scope.canvas`, `StealthAndVision.canvas`, `FragmentsSystem.canvas`, wireframes, and narrative arcs) for instant visual reference.",
+            },
+          },
+          {
+            title: {
+              es: "Metodología Ágil con Tablero Kanban & Control de Alcance:",
+              en: "Kanban Agile Methodology & Scope Management:",
+            },
+            desc: {
+              es: "Planificación del proyecto en 3 horizontes de alcance (*Mínimo, Ideal, Post-Jam*) y seguimiento visual de tareas en Kanban para garantizar un bucle jugable sólido desde las primeras versiones.",
+              en: "Structured scope across 3 production tiers (*Minimum, Ideal, Post-Jam*) paired with a Kanban board to track tasks and keep every incremental build playable.",
+            },
+          },
+          {
+            title: {
+              es: "Diseño de Sigilo Táctico y Narrativa Ambiental:",
+              en: "Tactical Stealth Design & Environmental Storytelling:",
+            },
+            desc: {
+              es: "Equilibrio entre patrullas con conos de visión letales, vulnerabilidad por la espalda, minijuegos de hackeo en tiempo real sin pausar la tensión del pasillo y pistas narrativas progresivas en notas y fotografías.",
+              en: "Balanced lethal guard vision cones against backstab vulnerability, real-time hacking minigames that preserve corridor tension, and progressive environmental clues.",
+            },
+          },
+        ],
+      },
+      challengesAndLearnings: [
+        {
+          challenge: {
+            es: "Evitar que la documentación del diseño quedara desactualizada o resultara densa de leer durante el ritmo acelerado de la Game Jam.",
+            en: "Preventing design documentation from becoming outdated or too dense to read amid a fast-paced Game Jam.",
+          },
+          learning: {
+            es: "Migrar los documentos `.md` a un HUB visual interactivo en Obsidian `.canvas` articulado con tarjetas Kanban, facilitando la alineación rápida entre programación, diseño de niveles y narrativa.",
+            en: "Migrated text-heavy `.md` specs into a visual Obsidian `.canvas` HUB paired with a Kanban board, accelerating alignment across gameplay coding, level layout, and narrative.",
+          },
+        },
+        {
+          challenge: {
+            es: "Coordinar capas físicas, ordenamiento visual (`Y-Sort`) en pasillos oscuros y el bloqueo de controles cuando se activan diálogos o minijuegos.",
+            en: "Coordinating physics layers, `Y-Sort` depth ordering near upper walls, and clean input locking across Dialogic timelines and live minigames.",
+          },
+          learning: {
+            es: "Centralizar los tilesets en grilla de 64x64, gestionar dinámicamente colisiones por sala en `show_room.gd` y conectar señales de Dialogic al controlador del jugador.",
+            en: "Standardized tilesets to 64x64, managed per-room physics layer visibility in `show_room.gd`, and hooked Dialogic signals directly into player input gating.",
+          },
+        },
+      ],
+      gallery: [
+        {
+          src: "./images/projects/IAm/boards/obsidian_canvas_board.png",
+          caption: {
+            es: "1. MiniGDD Master HUB en Obsidian (.canvas): Arquitectura visual del diseño conectando los 3 bucles de conciencia, sistemas de sigilo, minijuegos y wireframes.",
+            en: "1. MiniGDD Master HUB in Obsidian (.canvas): Visual design architecture linking the 3 awareness loops, stealth systems, minigames, and UI wireframes.",
+          },
+        },
+        {
+          src: "./images/projects/IAm/boards/kanban_board.png",
+          caption: {
+            es: "2. Gestión Ágil con Kanban: Tablero del equipo (Grupo Lamda Games) estructurado por hitos (M1–M4) y columnas de Game Design, Narrativa, Programación y Arte.",
+            en: "2. Agile Kanban Management: Team board (Grupo Lamda Games) organized by milestones (M1–M4) across Game Design, Narrative, Programming, and Art.",
+          },
+        },
+        {
+          src: "./images/projects/IAm/gameplay_1.png",
+          caption: {
+            es: "3. Inicio del Bucle en Celda: Inspección narrativa de la fotografía de la mujer, HUD de salud/estamina y contador de fragmentos.",
+            en: "3. Cell Loop Awakening: Narrative clue inspection of the woman's photograph alongside health/stamina HUD and fragment counter.",
+          },
+        },
+        {
+          src: "./images/projects/IAm/gameplay_4.png",
+          caption: {
+            es: "4. Hackeo de Cerradura Electrónica: Minijuego de conexión de circuitos integrado en tiempo real para escapar de la celda y abrir puertas.",
+            en: "4. Electronic Lock Hacking: Real-time circuit-wiring minigame integrated into gameplay to unlock cell and corridor doors.",
+          },
+        },
+        {
+          src: "./images/projects/IAm/gameplay_3.png",
+          caption: {
+            es: "5. Infiltración y Sigilo Cenital 2D: Patrullaje de guardias sobre NavigationRegion2D con conos de visión dinámicos en los pasillos.",
+            en: "5. 2D Top-Down Stealth Infiltration: Autonomous guard patrol over NavigationRegion2D featuring dynamic flashlight vision cones.",
+          },
+        },
+        {
+          src: "./images/projects/IAm/gameplay_2.png",
+          caption: {
+            es: "6. Terminales de Oficina y Precisión: Minijuego de sincronización en consolas de seguridad para recuperar fragmentos de memoria.",
+            en: "6. Office Terminals & Precision Hacking: Timing-bar minigame on security consoles to unlock repressed memory fragments.",
+          },
+        },
+        {
+          src: "./images/projects/IAm/extra/Newspaper.png",
+          caption: {
+            es: "7. Clímax y Revelación Narrativa: Recorte de periódico de la cinemática final que descubre la tragedia detrás de la fotografía.",
+            en: "7. Narrative Climax & Revelation: Final cutscene newspaper clipping uncovering the tragedy behind the photograph.",
+          },
+        },
+      ],
+    },
+  },
+  {
     id: "beyond-the-screen",
     title: "Beyond the Screen",
     category: "game",

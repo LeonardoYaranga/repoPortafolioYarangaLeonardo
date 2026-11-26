@@ -371,7 +371,7 @@ function openProjectModal(projectId) {
 
   // Construir links de acción
   let linksHtml = "";
-  if (project.links.github) {
+  if (project.links.github && !project.links.githubPrivate) {
     linksHtml += `<a href="${project.links.github}" target="_blank" class="modal-link-btn"><i class="fa-brands fa-github"></i> ${dict.modal_btn_github}</a>`;
   }
   if (project.links.itchio) {
