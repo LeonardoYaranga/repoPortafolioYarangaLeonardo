@@ -213,7 +213,16 @@
           </div>
           <div class="edu-lang-content">
             <h4>Universidad de las Fuerzas Armadas ESPE</h4>
-            <p class="degree-title" data-i18n="edu_degree">Ingeniería de Software / Software Engineering</p>
+            <div class="degree-row">
+              <p class="degree-title" data-i18n="edu_degree">Ingeniería de Software / Software Engineering</p>
+              <button type="button" class="connect-btn degree-cert-btn" id="open-degree-modal-btn" aria-label="Ver título">
+                <span class="connect-btn-text">
+                  <i class="fa-solid fa-award"></i>
+                  <span data-i18n="edu_view_degree">VER TÍTULO</span>
+                </span>
+                <i class="fa-solid fa-eye connect-arrow"></i>
+              </button>
+            </div>
           </div>
         </div>
 
@@ -280,6 +289,34 @@
         </button>
         <div class="modal-content" id="modal-content">
           <!-- Dynamic Content Injected via script.js -->
+        </div>
+      </div>
+    </div>
+
+    <!-- DEGREE CERTIFICATE MODAL POPUP -->
+    <div id="degree-modal" class="project-modal degree-modal hidden" aria-hidden="true" role="dialog">
+      <div class="modal-backdrop" id="degree-modal-backdrop"></div>
+      <div class="modal-dialog degree-modal-dialog">
+        <div class="degree-modal-header">
+          <div class="degree-modal-title-group">
+            <i class="fa-solid fa-award"></i>
+            <div>
+              <h3 data-i18n="degree_modal_title">Certificado de Registro de Título</h3>
+              <p>Universidad de las Fuerzas Armadas ESPE — SENESCYT / SNIESE</p>
+            </div>
+          </div>
+          <div class="degree-modal-actions">
+            <a href="./images/Titulo_1726781402.pdf" target="_blank" rel="noopener noreferrer" class="degree-external-btn">
+              <i class="fa-solid fa-up-right-from-square"></i>
+              <span data-i18n="degree_modal_open_tab">Abrir en pestaña</span>
+            </a>
+            <button type="button" class="modal-close-btn degree-close-btn" id="degree-modal-close-btn" aria-label="Cerrar modal">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+        </div>
+        <div class="degree-modal-body">
+          <iframe src="./images/Titulo_1726781402.pdf#view=FitH" title="Certificado de Título Leonardo Yaranga" class="degree-pdf-frame"></iframe>
         </div>
       </div>
     </div>

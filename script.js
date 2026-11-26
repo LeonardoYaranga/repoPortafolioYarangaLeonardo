@@ -116,6 +116,9 @@ const translations = {
       "Flujo colaborativo Git, integración ágil (Scrum/Kanban) y modelado BPMN.",
     edu_heading: "Educación",
     edu_degree: "Ingeniería de Software",
+    edu_view_degree: "VER TÍTULO",
+    degree_modal_title: "Certificado de Registro de Título",
+    degree_modal_open_tab: "Abrir en pestaña",
     lang_heading: "Idiomas",
     lang_es_label: "Español:",
     lang_es_level: "Nativo",
@@ -169,6 +172,9 @@ const translations = {
       "Collaborative Git workflow, agile development (Scrum/Kanban), and BPMN process modeling.",
     edu_heading: "Education",
     edu_degree: "Software Engineering",
+    edu_view_degree: "VIEW DEGREE",
+    degree_modal_title: "Official Degree Registration Certificate",
+    degree_modal_open_tab: "Open in new tab",
     lang_heading: "Languages",
     lang_es_label: "Spanish:",
     lang_es_level: "Native",
@@ -564,6 +570,28 @@ function closeProjectModal() {
   }, 250);
 }
 
+// Abrir Modal de Certificado de Título
+function openDegreeModal() {
+  const modal = document.getElementById("degree-modal");
+  if (!modal) return;
+  modal.classList.remove("hidden");
+  requestAnimationFrame(() => {
+    modal.classList.add("active");
+    document.body.style.overflow = "hidden";
+  });
+}
+
+// Cerrar Modal de Certificado de Título
+function closeDegreeModal() {
+  const modal = document.getElementById("degree-modal");
+  if (!modal || modal.classList.contains("hidden")) return;
+  modal.classList.remove("active");
+  setTimeout(() => {
+    modal.classList.add("hidden");
+    document.body.style.overflow = "";
+  }, 250);
+}
+
 // Inicialización de filtros y listeners
 document.addEventListener("DOMContentLoaded", () => {
   // 1. Aplicar idioma guardado o por defecto (renderiza proyectos y actualiza textos)
@@ -592,10 +620,25 @@ document.addEventListener("DOMContentLoaded", () => {
     backdrop.addEventListener("click", closeProjectModal);
   }
 
-  // 5. Cerrar con tecla Escape (Cierra cualquier modal o drawer abierto)
+  // 5. Modal de Certificado de Título
+  const openDegreeBtn = document.getElementById("open-degree-modal-btn");
+  if (openDegreeBtn) {
+    openDegreeBtn.addEventListener("click", openDegreeModal);
+  }
+  const closeDegreeBtn = document.getElementById("degree-modal-close-btn");
+  if (closeDegreeBtn) {
+    closeDegreeBtn.addEventListener("click", closeDegreeModal);
+  }
+  const degreeBackdrop = document.getElementById("degree-modal-backdrop");
+  if (degreeBackdrop) {
+    degreeBackdrop.addEventListener("click", closeDegreeModal);
+  }
+
+  // 6. Cerrar con tecla Escape (Cierra cualquier modal o drawer abierto)
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
       closeProjectModal();
+      closeDegreeModal();
       closeSideMenu();
     }
   });
